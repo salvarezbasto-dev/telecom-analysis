@@ -2,7 +2,10 @@
 Exploramos, limpiamos y analizamos tres bases de datos de la empresa de telecomunicaciones ConnectaTel para identificar patrones de uso, detectar comportamientos atípicos y comprender qué segmentos de clientes muestran necesidades diferenciadas.
 
 # Objetivo del proyecto
-qué preguntas de negocio se buscaban responder.
+- Identificar patrones de uso
+- Detectar comportamientos atípicos
+- Comprender qué segmentos de clientes muestran necesidades diferenciadas
+- Utilizar análisis para optimizar la oferta comercial y mejorar la experiencia del usuario
 
 # Datasets utilizados
 `plans.csv`: los planes actuales (precio, minutos incluidos, GB incluidos, costo por extra).
